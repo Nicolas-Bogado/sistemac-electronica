@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistemac Electrónica - Servicio Técnico</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: #0b59be;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+    }
+    .hero {
+      background: url("https://picsum.photos/1600/500?electronics") no-repeat center center;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(11, 89, 190, 0.7);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .service-card {
+      transition: transform 0.3s;
+    }
+    .service-card:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #0b59be;
+      color: white;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="https://sistemacelectronica.com.ar">
+        <img src="Rimberio.png" alt="Sistemac Electrónica Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="display-4 fw-bold">Servicio Técnico en PC, Notebooks y TV</h1>
+      <p class="lead">Soluciones rápidas y confiables en Longchamps</p>
+      <a href="https://wa.me/541171396906" class="btn btn-light btn-lg mt-3">📲 WhatsApp Directo</a>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4 fw-bold">Nuestros Servicios</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card service-card shadow-lg p-3">
+            <img src="https://picsum.photos/300/200?pc" class="card-img-top rounded" alt="PC">
+            <div class="card-body">
+              <h5 class="card-title">Reparación de PC</h5>
+              <p class="card-text">Formateo, instalación de Windows, limpieza y optimización.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card shadow-lg p-3">
+            <img src="https://picsum.photos/300/200?notebook" class="card-img-top rounded" alt="Notebook">
+            <div class="card-body">
+              <h5 class="card-title">Soporte para Notebooks</h5>
+              <p class="card-text">Cambio de piezas, instalación de programas, mantenimiento completo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card shadow-lg p-3">
+            <img src="https://picsum.photos/300/200?tv" class="card-img-top rounded" alt="TV">
+            <div class="card-body">
+              <h5 class="card-title">Reparación de TV</h5>
+              <p class="card-text">Solución de problemas de imagen, sonido y componentes internos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4 fw-bold">Sobre Nosotros</h2>
+      <p>En <strong>Sistemac Electrónica</strong> contamos con más de 10 años de experiencia en reparación de equipos tecnológicos. Ofrecemos un servicio rápido, seguro y garantizado para que tengas tus dispositivos funcionando al 100%.</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 fw-bold">Contacto</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="shadow p-4 rounded bg-light">
+            <p><strong>📍 Dirección:</strong> Longchamps</p>
+            <p><strong>📞 Teléfono:</strong> 11 7139-6906</p>
+            <p><strong>📲 WhatsApp:</strong> <a href="https://wa.me/541171396906" target="_blank">Chatear ahora</a></p>
+            <p><strong>📷 Instagram:</strong> <a href="https://instagram.com/sistemac_electronica" target="_blank">@sistemac_electronica</a></p>
+            <p><strong>🌐 Web:</strong> <a href="https://sistemacelectronica.com.ar" target="_blank">sistemacelectronica.com.ar</a></p>
+            <hr>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control" placeholder="Tu nombre">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input type="email" class="form-control" placeholder="ejemplo@correo.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="4" placeholder="Escribe tu consulta..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">© 2025 Sistemac Electrónica - Todos los derechos reservados</p>
+      <p>
+        <a href="https://sistemacelectronica.com.ar">sistemacelectronica.com.ar</a> | 
+        <a href="https://wa.me/541171396906" target="_blank">WhatsApp</a> | 
+        <a href="https://instagram.com/sistemac_electronica" target="_blank">Instagram</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
